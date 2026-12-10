@@ -1,0 +1,8 @@
+node_modules/
+dist/
+site/dist/
+src/assets.js
+*.tgz
+.vercel/
+tools/__pycache__/
+tools/.agents/

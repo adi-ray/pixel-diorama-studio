@@ -1,0 +1,62 @@
+{
+  "name": "pixel-diorama",
+  "version": "0.1.0",
+  "description": "Sprite-stacked pixel-art dioramas and 30-second vertical Shorts in the browser: a <pixel-diorama> web component, a full no-code studio, a voxel drawing API and plain-words scene building. No server, no AI.",
+  "type": "module",
+  "main": "./dist/pixel-diorama.js",
+  "module": "./dist/pixel-diorama.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./dist/pixel-diorama.js"
+    },
+    "./script": "./dist/pixel-diorama.min.js",
+    "./package.json": "./package.json"
+  },
+  "unpkg": "./dist/pixel-diorama.min.js",
+  "jsdelivr": "./dist/pixel-diorama.min.js",
+  "files": [
+    "dist",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": true,
+  "keywords": [
+    "pixel-art",
+    "sprite-stacking",
+    "voxel",
+    "diorama",
+    "web-component",
+    "canvas",
+    "shorts",
+    "video",
+    "anime",
+    "no-code",
+    "custom-element"
+  ],
+  "license": "MIT",
+  "author": "Aditya Ray",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adi-ray/pixel-diorama-studio.git"
+  },
+  "homepage": "https://github.com/adi-ray/pixel-diorama-studio#readme",
+  "bugs": {
+    "url": "https://github.com/adi-ray/pixel-diorama-studio/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "lint": "npx -y eslint@8 --no-eslintrc --env browser,es2022 --parser-options=sourceType:module --parser-options=ecmaVersion:2022 --rule \"{\\\"no-undef\\\":\\\"error\\\"}\" src",
+    "prepublishOnly": "npm run lint && npm run build",
+    "test": "node tests/smoke.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.49.0"
+  }
+}
